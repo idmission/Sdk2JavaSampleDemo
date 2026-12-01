@@ -4,8 +4,7 @@ plugins {
 }
 
 android {
-    compileSdkVersion 33
-    buildToolsVersion "30.0.3"
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.idmission.sdk2.sample"
@@ -30,6 +29,8 @@ android {
     kotlinOptions {
         jvmTarget = '1.8'
     }
+
+    namespace 'com.idmission.sdk2'
 }
 
 dependencies {
